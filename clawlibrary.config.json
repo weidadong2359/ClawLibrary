@@ -1,15 +1,15 @@
 {
   "openclaw": {
-    "home": "",
-    "workspace": ""
+    "home": "/root/.openclaw",
+    "workspace": "/root/.openclaw/workspace"
   },
   "server": {
-    "host": "127.0.0.1",
+    "host": "0.0.0.0",
     "port": 5173
   },
   "ui": {
-    "defaultLocale": "en",
-    "showDebugToggle": false,
+    "defaultLocale": "zh",
+    "showDebugToggle": true,
     "defaultDebugVisible": false,
     "showInfoToggle": true,
     "defaultInfoPanelVisible": true,

@@ -210,3 +210,21 @@ npm run qa:visual
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=shengyu-meng/ClawLibrary&type=Date)](https://www.star-history.com/#shengyu-meng/ClawLibrary&Date)
+
+## 通过 Cloudflare Tunnel 远程访问
+
+如果你需要远程访问龙虾图书馆，但不想开放防火墙端口，可以使用 Cloudflare Tunnel：
+
+```bash
+# 如果还没安装 cloudflared，先安装
+# https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/
+
+# 启动隧道（在另一个终端）
+cloudflared tunnel --url http://localhost:5173
+
+# 隧道会提供一个临时公网地址，类似：
+# https://xxx-xxx-xxx.trycloudflare.com
+```
+
+龙虾图书馆现在已经内置了 `allowedHosts` 配置，默认支持 Cloudflare Tunnel 域名。
+

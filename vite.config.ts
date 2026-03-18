@@ -505,7 +505,9 @@ export default defineConfig({
     emptyOutDir: false
   },
   server: {
+    allowedHosts: [".trycloudflare.com"],
     host: clawlibraryConfig.server.host,
     port: clawlibraryConfig.server.port
   }
 });
+

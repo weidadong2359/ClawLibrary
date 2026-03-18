@@ -221,3 +221,21 @@ Assets are licensed under CC BY-NC-SA 4.0:
 ## Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=shengyu-meng/ClawLibrary&type=Date)](https://www.star-history.com/#shengyu-meng/ClawLibrary&Date)
+
+## Remote Access via Cloudflare Tunnel
+
+If you need to access ClawLibrary remotely without opening firewall ports, you can use Cloudflare Tunnel:
+
+```bash
+# Install cloudflared if not already installed
+# https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/downloads/
+
+# Start the tunnel (in a separate terminal)
+cloudflared tunnel --url http://localhost:5173
+
+# The tunnel will provide a temporary public URL like:
+# https://xxx-xxx-xxx.trycloudflare.com
+```
+
+ClawLibrary now includes `allowedHosts` configuration to support Cloudflare Tunnel domains by default.
+
